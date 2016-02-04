@@ -63,10 +63,10 @@ safe|Issues a cmd getlasterror|0|No|
 
 __Returns__
 
-Number of files been deleted, or nil with error message
+Number of files deleted, or nil with error message
 
 ```lua
-local n, err = gridfs:remove(fields, continue_on_err, safe)
+local n, err = gridfs:remove(fields, singleRemove, safe)
 ```
 
 ### :get
