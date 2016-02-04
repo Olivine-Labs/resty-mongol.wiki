@@ -2,7 +2,7 @@ You will need a Mongo database connection object for these methods. See [[Connec
 
 __Methods:__
 
- - [[listCollections|Database#listCollections]]
+ - [[list|Database#list]]
  - [[get_col|Database#get_col]]
  - [[add_user|Database#add_user]]
  - [[auth|Database#auth]]
@@ -11,7 +11,7 @@ __Methods:__
 
 ## Collections
 
-### :listCollections
+### :list
 
 List the collections for the currently selected database.
 
@@ -24,7 +24,7 @@ __Returns__
 A table array of collections, or nil.
 
 ```lua
-local collections = db:listCollections()
+local collections = db:list()
 for _, collection in ipairs( collections ) do
   print( collection.name )
 end
