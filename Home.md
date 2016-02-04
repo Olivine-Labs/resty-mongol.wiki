@@ -1,7 +1,7 @@
 lua-resty-mongol
 ================
 
-__Native Lua Mongodb driver__ supporting both luasocket and the ngx_lua cosocket API. Depends on [ngx_openresty 1.0.11.7 or better](http://openresty.org/#Download) __OR__ [LuaJIT](http://luajit.org) and [ngx_lua 0.5.0rc5 or better](https://github.com/chaoslawful/lua-nginx-module/tags).
+__Native Lua MongoDB driver__ supporting both luasocket and the ngx_lua cosocket API. Depends on [ngx_openresty 1.0.11.7 or better](http://openresty.org/#Download) __OR__ [LuaJIT](http://luajit.org) and [ngx_lua 0.5.0rc5 or better](https://github.com/chaoslawful/lua-nginx-module/tags).
 
 Usage Guide
 -----------
